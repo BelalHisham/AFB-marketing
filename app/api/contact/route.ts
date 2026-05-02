@@ -29,7 +29,7 @@ export async function POST(request: Request) {
 
     // Send email to your address
     const emailResponse = await resend.emails.send({
-      from: 'noreply@afbmarketing.com',
+      from: 'info@afbmarketing.com',
       to: 'afbmarketing26@gmail.com',
       subject: `New Contact Form Submission from ${body.name}`,
       html: `
@@ -70,7 +70,7 @@ export async function POST(request: Request) {
 
     // Optionally send confirmation email to the user
     await resend.emails.send({
-      from: 'noreply@afbmarketing.com',
+      from: 'info@afbmarketing.com',
       to: body.email,
       subject: 'We Received Your Message - AFB Marketing',
       html: `
@@ -81,7 +81,7 @@ export async function POST(request: Request) {
           
           <p>We&apos;ve received your inquiry and appreciate you reaching out. Our team will review your information and get back to you within 24 hours to schedule your free strategy call.</p>
           
-          <p style="margin-top: 30px;">In the meantime, if you have any questions, feel free to reply to this email or contact us at hello@afbmarketing.com.</p>
+          <p style="margin-top: 30px;">In the meantime, if you have any questions, feel free to reply to this email or contact us at info@afbmarketing.com.</p>
           
           <p style="margin-top: 30px;">Best regards,<br/>The AFB Marketing Team</p>
           
