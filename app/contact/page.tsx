@@ -184,10 +184,10 @@ export default function ContactPage() {
                       Email
                     </span>
                     <a
-                      href="mailto:hello@afbmarketing.com"
+                      href="mailto:info@afbmarketing.com"
                       className="text-foreground hover:text-primary transition-colors"
                     >
-                      hello@afbmarketing.com
+                      info@afbmarketing.com
                     </a>
                   </div>
 
